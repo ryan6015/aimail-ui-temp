@@ -1,0 +1,39 @@
+# Dependency & Build Artifacts
+node_modules
+dist
+dist-ssr
+coverage
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# IDE & OS Files
+.vscode
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Version Control
+.git
+.gitignore
+.gitattributes
+
+# Project Files (Not needed for build)
+README.md
+GEMINI.md
+Dockerfile
+.dockerignore
+.editorconfig
+.prettierrc.json
+.oxlintrc.json
+eslint.config.js
